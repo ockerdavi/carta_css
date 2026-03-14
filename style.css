@@ -1,0 +1,25 @@
+body{
+    background-color: gray;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.carta{
+    background-color: white;
+    width: 100%;
+    max-width: 700px;
+    padding: 60px;
+    line-height: 1.6;
+    margin: auto;
+}
+.cabecalho{
+    text-align: right;
+    margin-bottom: 40px;
+}
+.saudação{
+    text-align: left;
+}
+.texto{
+    text-indent: 50px;
+}
+.att{
+    text-align: left;
+}
